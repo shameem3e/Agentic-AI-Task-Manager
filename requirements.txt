@@ -1,0 +1,8 @@
+llama-cpp-python
+APScheduler
+plyer
+python-dateutil
+dateparser
+pydantic
+ics
+tzlocal
